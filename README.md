@@ -8,7 +8,7 @@
 
 <br>
 
-This is a **production-ready Retrieval-Augmented Generation pipeline** built on top of the **Elastic Stack**.  
+This is a **production-grade Retrieval-Augmented Generation pipeline** built on top of the **Elastic Stack**.  
 It brings together:
 -   **Hybrid Search** → BM25 + ELSER (sparse embeddings) + Dense Embeddings (MiniLM) with Reciprocal Rank Fusion
 -   **Multi-modal Ingestion** → PDF ingestion from Google Drive, text extraction, token-level chunking
